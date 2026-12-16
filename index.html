@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/css/bootstrap.min.css'/>
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+<body class="d-flex align-items-center">
+    <div class="main-container-div container rounded-3">
+        <div class="row">
+            <div class="heading-div">
+                <h2 class="text-center">To-Do List</h2>
+
+            </div>
+            <div class="d-flex gap-4 p-5 input-div">
+                <input type="text"
+                placeholder="Add new task here..."
+                id="userInput"
+                maxlength="30"
+                autocomplete="off">
+                <button class="submit-btn" id="submit-btn">
+                  Add
+                </button>
+            </div>
+            <div class="list-item-main-div px-5 pb-4">
+
+                <ul></ul>
+
+            </div>
+                <div
+                class="error-msg-main-div">
+                  <p>Please enter a valid task</p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="./app.js"></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.min.js'></script>
+</body>
+</html>
